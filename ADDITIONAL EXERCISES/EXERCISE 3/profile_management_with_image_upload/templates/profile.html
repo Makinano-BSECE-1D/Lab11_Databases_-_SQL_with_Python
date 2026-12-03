@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Edit Profile{% endblock %}
+{% block content %}
+<h2>Edit Profile</h2>
+<form method="post" enctype="multipart/form-data">
+  <label>Display name</label><br>
+  <input type="text" name="display_name" value="{{ user.display_name or '' }}" required><br>
+  <label>Profile picture (.jpg, .jpeg, .png)</label><br>
+  <input type="file" name="profile_image" accept=".jpg,.jpeg,.png,image/jpeg,image/png"><br><br>
+  <button type="submit">Save</button>
+</form>
+{% endblock %}
